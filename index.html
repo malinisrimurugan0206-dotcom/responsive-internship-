@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find and explore exciting internship opportunities.">
+    <title>InternHub - Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>InternHub</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <section class="hero">
+            <h2>Find Your Dream Internship</h2>
+            <p>Explore opportunities, gain experience, and build your future.</p>
+        </section>
+
+        <section class="search-section" aria-label="Search internships">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search internships..."
+                aria-label="Search internships by title or company"
+            >
+
+            <select id="categoryFilter" aria-label="Filter by category">
+                <option value="">All Categories</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Python">Python</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+
+            <select id="locationFilter" aria-label="Filter by location">
+                <option value="">All Locations</option>
+                <option value="Remote">Remote</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Bangalore">Bangalore</option>
+            </select>
+        </section>
+
+        <section class="internships" id="internships">
+            <h2>Latest Internships</h2>
+
+            <div class="internship-container" id="internshipContainer">
+                <!-- Internship cards will be added using JavaScript -->
+            </div>
+
+            <p id="noResults" role="status" hidden>
+                No internships found.
+            </p>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About InternHub</h2>
+            <p>
+                InternHub helps students discover internship opportunities
+                and develop professional skills for their careers.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 InternHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
